@@ -11,14 +11,17 @@ database, or Node.js application server.
 
 ## Quickstart
 
-Use Node.js 24.22.1 LTS (pinned in `.nvmrc`, CI, and Docker) and npm. If you use
-nvm, run `nvm install` and `nvm use` in this directory. The minimum supported
-versions are Node.js 22.23.4 and npm 9.6.5. Docker and Docker Compose are optional
-unless you are testing the production image or deployment configuration.
+Use Node.js 24.22.3 LTS (pinned in `.nvmrc`, CI, and Docker) and npm. If you use
+nvm, run `nvm install` and `nvm use` in this directory. The project also supports
+Node.js 22.x from 22.23.5 and Node.js 26.13.1 or later. CI and Docker use npm
+11.21.3 as pinned in `package.json`.
+Docker and Docker Compose are optional unless you are testing the production
+image or deployment configuration.
 
 Install the locked dependencies and start Astro's development server:
 
 ```bash
+npm install --global "$(node -p 'require("./package.json").packageManager')"
 npm ci
 npm run dev
 ```
