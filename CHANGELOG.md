@@ -1,3 +1,9 @@
+## 0.8.0 (2026-11-25)
+
+### Feat
+
+- add scorched earth card
+
 ## 0.7.0 (2026-10-31)
 
 ### Feat
