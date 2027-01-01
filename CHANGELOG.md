@@ -1,3 +1,9 @@
+## 0.8.1 (2027-01-01)
+
+### Refactor
+
+- feature MG Launcher on the Projects page
+
 ## 0.8.0 (2026-11-25)
 
 ### Feat
